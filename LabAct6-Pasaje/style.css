@@ -1,0 +1,47 @@
+/*External CSS*/
+
+
+/*Element Selectors*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightyellow;    
+    text-decoration: none;
+}
+
+h1 {
+    color: darkblue;
+}
+
+/*Group Selectors*/
+h1,h3 {
+    text-align: center;
+}
+
+/*Class Selector*/
+.details {
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid grey;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+/*ID Selector*/
+#social-links {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    gap: 100px;
+}
+
+/*Descendent Selector*/
+#social-links a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/*Pseudo-Class Selector*/
+#social-links a:hover {
+    background-color: blue;
+    color: yellow;
+}
